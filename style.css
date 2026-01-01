@@ -1,0 +1,65 @@
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.keyboard {
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.key {
+  background: #f2f2e9;
+  color: #000;
+  padding: 12px;
+  margin: 3px;
+  min-width: 42px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 4px #999;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.key:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px #666;
+}
+
+.wide {
+  min-width: 70px;
+}
+
+.enter {
+  min-width: 118px;
+}
+
+.shift {
+  min-width: 129px;
+}
+
+.space {
+  min-width: 410px;
+}
+
+.esc {
+  background: #d35400;
+   min-width: 100px;
+  color: #fff;
+  margin-right: 4%;
+}
+
+.orange {
+  background: #d35400;
+  color: #fff;
+}
